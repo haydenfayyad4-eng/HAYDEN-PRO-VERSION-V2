@@ -1,2 +1,2 @@
 pip install requests
-python test_api.py
+python test_api.
